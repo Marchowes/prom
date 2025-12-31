@@ -7,7 +7,7 @@
 // PromFrame.cpp : implementation of the CPromFrame class
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 
 #include "GraphView.h"

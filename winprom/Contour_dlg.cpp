@@ -7,7 +7,7 @@
 // Contour_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "Contour_dlg.h"
 

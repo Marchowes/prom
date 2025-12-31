@@ -7,7 +7,7 @@
 // ProfileView.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "ProfileView.h"
 #include "PromFrame.h"

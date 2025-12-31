@@ -7,7 +7,7 @@
 // ErrorAllow_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "ErrorAllow_dlg.h"
 #include "ErrorParam_dlg.h"

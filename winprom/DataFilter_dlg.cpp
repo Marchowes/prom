@@ -7,7 +7,7 @@
 // DataFilter_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "DataFilter_dlg.h"
 #include "DataListView.h"

@@ -7,7 +7,7 @@
 // TreeFilter_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "TreeFilter_dlg.h"
 

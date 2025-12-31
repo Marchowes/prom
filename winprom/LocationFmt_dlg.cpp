@@ -7,7 +7,7 @@
 // LocationFmt_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "LocationFmt_dlg.h"
 
@@ -19,7 +19,7 @@ static char THIS_FILE[] = __FILE__;
 
 
 static const char *real_fmt[][2]={ // [GridPoint::angle_format][news_f]
-  "%10.4f","%8.4f°%c",
+  "%10.4f","%8.4fï¿½%c",
   0,0,0,0,
   "%10.6f","%9.6f%c",
   "%9.4fG","%8.4fG%c",

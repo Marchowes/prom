@@ -7,11 +7,11 @@
 // FeatureFmt_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "FeatureFmt_dlg.h"
 #include "LocationFmt_dlg.h"
-#include "point.h"
+#include "Point.h"
 
 #ifdef _DEBUG
 #define new DEBUG_NEW
@@ -74,7 +74,7 @@ END_MESSAGE_MAP()
 // Format structure implementation
 
 static const char *elev_fmt[][3]={ // [csv][Feature_fmt::Elev_fmt]
-  "%M","%M±%R","%L to %H",
+  "%M","%Mï¿½%R","%L to %H",
   "%M","%M,%R","%L,%H"
 };
 static const char *precise_fmt[]={ // [Feature_fmt::elev_fmt]

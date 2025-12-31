@@ -9,7 +9,7 @@
 
 
 #include "GridPoint.h"
-#include "block.h"
+#include "Block.h"
 
 struct Rectangl : Block<GridPoint_cart::Coord,2> {
 /***********************************************************************

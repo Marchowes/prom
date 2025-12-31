@@ -7,7 +7,7 @@
 // RunoffNbrListView.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "RunoffNbrListView.h"
 #include "ListFrame.h"

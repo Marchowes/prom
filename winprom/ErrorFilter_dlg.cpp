@@ -7,7 +7,7 @@
 // ErrorFilter_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "ErrorFilter_dlg.h"
 #include "ErrorAnal_dlg.h"

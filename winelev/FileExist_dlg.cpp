@@ -7,7 +7,7 @@
 // FileExist_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winelev.h"
 #include "FileExist_dlg.h"
 

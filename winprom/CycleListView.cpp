@@ -7,7 +7,7 @@
 // CycleListView.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "CycleListView.h"
 #include "ListFrame.h"

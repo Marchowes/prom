@@ -7,7 +7,7 @@
 // ConvertCtl_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include <sys/types.h>
 #include <sys/stat.h>
 #include "winelev.h"

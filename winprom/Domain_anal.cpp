@@ -4,9 +4,9 @@
 // This software is distributed under a license that is described in
 // the LICENSE file that accompanies it.
 //
-#include "stdafx.h"
+#include "StdAfx.h"
 
-#include "domain_anal.h"
+#include "Domain_anal.h"
 #include <float.h>
 #include <set>
 #include <algorithm>

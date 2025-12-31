@@ -13,8 +13,8 @@
 // FeatureFilter_dlg.h : header file
 //
 
-#include "interval.h"
-#include "point.h"
+#include "Interval.h"
+#include "Point.h"
 #include "Database.h"
 
 

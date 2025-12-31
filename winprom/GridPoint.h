@@ -18,7 +18,7 @@
 #include <stdio.h>
 #include <math.h>
 #include <assert.h>
-#include "file.h"
+#include "File.h"
 
 
 // First, a few general tidbits ...

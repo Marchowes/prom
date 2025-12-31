@@ -7,7 +7,7 @@
 // ParentType_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "ParentType_dlg.h"
 #include "PromSadl_dlg.h"

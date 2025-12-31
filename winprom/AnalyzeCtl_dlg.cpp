@@ -7,7 +7,7 @@
 // AnalyzeCtl_dlg.cpp : implementation file
 // removed comment
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "AnalyzeCtl_dlg.h"
 #include "domain_anal.h"

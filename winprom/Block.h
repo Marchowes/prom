@@ -9,7 +9,7 @@
 
 //#define test
 
-#include "interval.h"
+#include "Interval.h"
 
 
 template <class T, unsigned dim>

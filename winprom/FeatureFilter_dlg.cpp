@@ -7,7 +7,7 @@
 // FeatureFilter_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "FeatureFilter_dlg.h"
 #include "DataFilter_dlg.h"

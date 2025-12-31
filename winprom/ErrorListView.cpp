@@ -7,7 +7,7 @@
 // ErrorListView.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "ErrorListView.h"
 #include "ErrorAnal_dlg.h"

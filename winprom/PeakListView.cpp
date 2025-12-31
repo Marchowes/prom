@@ -7,7 +7,7 @@
 // PeakListView.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "PeakListView.h"
 #include "PromSadlListView.h"

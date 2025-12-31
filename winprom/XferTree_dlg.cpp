@@ -7,7 +7,7 @@
 // XferTree_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "XferTree_dlg.h"
 #include "Assoc_dlg.h"

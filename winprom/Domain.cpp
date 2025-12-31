@@ -6,10 +6,10 @@
 //
 #pragma warning (disable : 4786)
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include <algorithm>
 #include <map>
-#include "domain.h"
+#include "Domain.h"
 
 //#define trace_connect
 #ifndef NDEBUG

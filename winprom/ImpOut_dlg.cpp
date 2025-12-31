@@ -7,7 +7,7 @@
 // ImpOut_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "MapView.h"
 #include "ImpOut_dlg.h"

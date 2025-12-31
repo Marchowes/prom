@@ -8,7 +8,7 @@
 #define _POINT_
 
 #include "GridPoint.h"
-#include "rectangle.h"
+#include "Rectangle.h"
 #ifdef io_support
 #include "Database.h"
 #endif
