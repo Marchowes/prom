@@ -7,7 +7,7 @@
 // SaddleListView.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "SaddleListView.h"
 #include "ListFrame.h"

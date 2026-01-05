@@ -13,7 +13,7 @@
 using std::bad_alloc;
 #include <list>
 #include <queue>
-#include "point.h"
+#include "Point.h"
 using namespace std;
 #include "Rectangle.h"
 

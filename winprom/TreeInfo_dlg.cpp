@@ -7,7 +7,7 @@
 // TreeInfo_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "TreeInfo_dlg.h"
 #include "PromDoc.h"

@@ -7,7 +7,7 @@
 // ProfileParam_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "ProfileParam_dlg.h"
 

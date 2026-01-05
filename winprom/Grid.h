@@ -7,7 +7,7 @@
 #ifndef _GRID_
 #define _GRID_
 
-#include "grid_map.h"
+#include "Grid_map.h"
 
 typedef Map_cart<Elevation> Elev_map;
 

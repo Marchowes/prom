@@ -7,7 +7,7 @@
 // FeatureEdit_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "FeatureEdit_dlg.h"
 #include "LocationFmt_dlg.h"

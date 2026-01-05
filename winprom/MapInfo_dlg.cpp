@@ -7,7 +7,7 @@
 // MapInfo_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "MapInfo_dlg.h"
 #include "PromDoc.h"

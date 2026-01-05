@@ -7,7 +7,7 @@
 // Transform_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "Transform_dlg.h"
 

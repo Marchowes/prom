@@ -7,7 +7,7 @@
 // EditedList_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "EditedList_dlg.h"
 #include "FeatureFilter_dlg.h"

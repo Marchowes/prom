@@ -7,7 +7,7 @@
 // MapView.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "MapView.h"
 #include "GridView_dlg.h"

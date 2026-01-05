@@ -7,7 +7,7 @@
 // RQFinfo_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "RQFinfo_dlg.h"
 
@@ -176,7 +176,7 @@ BOOL CRQFinfo_dlg::OnInitDialog()
       v=DD-dd;
       u=Cxy;
     }
-    m_axis.Format("%d°",nint(57.2957795*atan2(v,u)));
+    m_axis.Format("%dï¿½",nint(57.2957795*atan2(v,u)));
     m_eigen1.Format("%d",nint(laplac/2+DD));
     m_eigen2.Format("%d",nint(laplac/2-DD));
     if (D!=0) {

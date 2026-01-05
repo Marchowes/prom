@@ -12,11 +12,11 @@
   neighbor iterator, grid iterator, and edge iterator classes.
  ***********************************************************************/
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include <stdlib.h>
 #include <ctype.h>
 #include "GridPoint.h"
-#include "interval.h"
+#include "Interval.h"
 
 const char *Interval<GridPoint_cart::Coord>::format="%L to %H";
 const char *Interval<GridPoint_cart::Coord>::elem_format="%5d";
@@ -241,7 +241,7 @@ GridPoint_cart::Coord sscansec(const char *text, char p, char n)
   // did we get a nonnegative number <=180? if not, format error
   if (t==text || fd>180 || fd<0) return coord_infty+1;
   text=t;
-  skip_white_delimiter("°:",text); // skip white space with possible degree sign
+  skip_white_delimiter("ï¿½:",text); // skip white space with possible degree sign
   if (*text=='\0') return (GridPoint_cart::Coord)(sign*fd*3600);
   if (sign>0) {
     // we had no minus sign at the beginning, so check for NEWS
@@ -304,13 +304,13 @@ void print_angle(FILE *f, GridPoint_cart::Coord sec, char p, char n)
 char *sprintsec(char *buf, GridPoint_cart::Coord sec, char p, char n)
 {
   if (sec<0) {sec*=-1; p=n;}
-  return buf+sprintf(buf,"%3ld°%02ld'%02ld\"%c",sec/3600,sec/60%60,sec%60,p);
+  return buf+sprintf(buf,"%3ldï¿½%02ld'%02ld\"%c",sec/3600,sec/60%60,sec%60,p);
 }
 
 char *sprintmin(char *buf, GridPoint_cart::Coord sec, char p, char n)
 {
   if (sec<0) {sec*=-1; p=n;}
-  return buf+sprintf(buf,"%3ld°%05.2f'%c",sec/3600,(double)(sec%3600)/60,p);
+  return buf+sprintf(buf,"%3ldï¿½%05.2f'%c",sec/3600,(double)(sec%3600)/60,p);
 }
 
 char *sprint_anyunit(char *buf, double x, char p, char n)

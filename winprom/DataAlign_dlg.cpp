@@ -7,7 +7,7 @@
 // DataAlign_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "DataAlign_dlg.h"
 #include "Assoc_dlg.h"

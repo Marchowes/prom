@@ -7,7 +7,7 @@
 // RunoffNbr_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "RunoffNbr_dlg.h"
 

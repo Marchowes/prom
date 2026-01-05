@@ -7,7 +7,7 @@
 // BdyWarn_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winelev.h"
 #include "BdyWarn_dlg.h"
 

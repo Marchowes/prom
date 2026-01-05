@@ -7,7 +7,7 @@
 // Shoreline_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "Shoreline_dlg.h"
 #include "FeatureTypeFilter_dlg.h"

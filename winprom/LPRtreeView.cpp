@@ -7,7 +7,7 @@
 // LPRtreeView.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "LPRtreeView.h"
 #include "PromSadlListView.h"

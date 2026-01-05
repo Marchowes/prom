@@ -7,7 +7,7 @@
 // ParentListView.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "ParentListView.h"
 #include "ListFrame.h"

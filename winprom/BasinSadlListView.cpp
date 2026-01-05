@@ -7,7 +7,7 @@
 // BasinSadlListView.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "BasinSadlListView.h"
 #include "CycleListView.h"

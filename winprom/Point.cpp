@@ -6,7 +6,7 @@
 //
 #include <stdafx.h>
 #include <string.h>
-#include "point.h"
+#include "Point.h"
 
 
 const char *Topo_point::format="loc=%L elev=%E";
@@ -426,9 +426,9 @@ FeatureFilter::FeatureFilter(bool ej)
 static void make_ASCII(CString& text)
 {
   static const char *ASCII= // translation from ISO Latin-1 letters
-    "AAAAAAÆCEEEEIIIIDNOOOOOxOUUUUYPBaaaaaaæceeeeiiiidnooooo/ouuuuypy";
-  text.Replace("Æ","AE");
-  text.Replace("æ","ae");
+    "AAAAAAï¿½CEEEEIIIIDNOOOOOxOUUUUYPBaaaaaaï¿½ceeeeiiiidnooooo/ouuuuypy";
+  text.Replace("ï¿½","AE");
+  text.Replace("ï¿½","ae");
   int n=text.GetLength();
   char *buf=text.GetBuffer(n);
   for (unsigned i=0; i<n; ++i) {

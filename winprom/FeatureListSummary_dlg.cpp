@@ -7,7 +7,7 @@
 // FeatureListSummary_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "FeatureListSummary_dlg.h"
 

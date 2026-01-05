@@ -7,7 +7,7 @@
 // DataFrame.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "DataFrame.h"
 #include "DataListView.h"

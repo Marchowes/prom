@@ -13,7 +13,7 @@
 // FeatureEdit_dlg.h : header file
 //
 
-#include "point.h"
+#include "Point.h"
 #include "Format.h"
 
 

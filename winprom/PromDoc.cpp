@@ -7,7 +7,7 @@
 // PromDoc.cpp : implementation of the CPromDoc class
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "PromDoc.h"
 #include "PromFrame.h"

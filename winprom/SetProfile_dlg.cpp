@@ -7,7 +7,7 @@
 // SetProfile_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "SetProfile_dlg.h"
 

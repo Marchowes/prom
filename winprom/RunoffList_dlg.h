@@ -14,7 +14,7 @@
 //
 
 #include "FeatureFilter_dlg.h"
-#include "domain.h"
+#include "Domain.h"
 
 
 struct RunoffFilter : FeatureFilter {

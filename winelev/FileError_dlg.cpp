@@ -7,7 +7,7 @@
 // FileError_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winelev.h"
 #include "FileError_dlg.h"
 

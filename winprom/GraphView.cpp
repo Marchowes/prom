@@ -7,7 +7,7 @@
 // GraphView.cpp : implementation of the CGraphView class
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "PromFrame.h"
 

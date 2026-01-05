@@ -13,7 +13,7 @@
 // TreeInfo_dlg.h : header file
 //
 
-#include "domain.h"
+#include "Domain.h"
 #include "LocationFmt_dlg.h"
 
 

@@ -7,7 +7,7 @@
 // PromSadl_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "PromSadl_dlg.h"
 #include "FeatureFilter_dlg.h"

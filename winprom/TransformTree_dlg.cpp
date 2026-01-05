@@ -7,7 +7,7 @@
 // TransformTree_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "TransformTree_dlg.h"
 

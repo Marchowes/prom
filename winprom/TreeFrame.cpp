@@ -7,7 +7,7 @@
 // TreeFrame.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "TreeFrame.h"
 #include "LPRtreeView.h"

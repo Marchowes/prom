@@ -7,7 +7,7 @@
 // Relief_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "Relief_dlg.h"
 #include "TransPal_dlg.h"

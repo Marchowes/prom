@@ -7,7 +7,7 @@
 #ifndef _DOMAIN_ANAL_
 #define _DOMAIN_ANAL_
 
-#include "domain.h"
+#include "Domain.h"
 #include "Grid.h"
 
 typedef Map_cart<Domain::Index> Index_map;

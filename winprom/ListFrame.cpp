@@ -7,7 +7,7 @@
 // ListFrame.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "ListFrame.h"
 #include "FeatureListView.h"

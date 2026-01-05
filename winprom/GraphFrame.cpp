@@ -7,7 +7,7 @@
 // GraphFrame.cpp : implementation of the CGraphFrame class
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 
 #include "GraphFrame.h"

@@ -7,7 +7,7 @@
 // GridView_dlg.cpp : implementation file
 //
 
-#include "stdafx.h"
+#include "StdAfx.h"
 #include "winprom.h"
 #include "GridView_dlg.h"
 
